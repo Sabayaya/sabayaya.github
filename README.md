@@ -1,5 +1,5 @@
 Aloha! Welcome to my coursework project of this semester. 
-Taking Software Engineering Courses quit tough. Luckyly i have responsive and dynamic teams, understanding and cool lecturers(love them all).
+Taking Software Engineering Courses quite tough. Luckyly i have responsive and dynamic teams, understanding and cool lecturers(love them all).
 So here is my coursework Enjoy!
 ---
 
