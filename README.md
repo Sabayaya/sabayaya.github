@@ -1,12 +1,13 @@
-Welcome! This repository is a showcase of my **Academic journey** and **Cybersecurity learning** as a student of Computer Networks and Security and an IT Security Operation Engineer at Etiqa.
-
+Aloha! Welcome to my coursework project of this semester. 
+Taking Software Engineering Courses quit tough. Luckyly i have responsive and dynamic teams, understanding and cool lecturers(love them all).
+So here is my coursework Enjoy!
 ---
 
 ## 📁 Repository Structure
 
 ### 🧾 Main Branch: `main`
 
-Contains coursework and reflection for the subject **Technology and Information System (TIS)**.
+
 
 ### 🔍 MY COURSEWORK: 
 - 📌 **Technology & Iformation System** (Assignment, Poster)
@@ -14,30 +15,22 @@ Contains coursework and reflection for the subject **Technology and Information 
 - 🎨 **Probability & Statistics** (Assigments , Project based on Survey )
 - 💭 **Reflection of Study** 
 
-📂 File: [`TIS Portfolio`](https://github.com/sabayaya)
+📂 File: [`Coursework 2025`](https://sabayaya.github.io/sabayaya.github/)
 
 
 
-This branch contains my **Cybersecurity tips** covering foundational practices and real-world advice.
 
-- Password hygiene
-- Phishing awareness
-- Multi-factor authentication
-- Wi-Fi safety
-- Physical security
-- Software updates
-- Firewalls & SIEM basics
 
-👉 Visit branch: [`Cybersecurity-tips`](https://github.com/sunddra/SECP1513-Technology-Information-System/tree/daily-cybersecurity-tips)
+
 
 ---
 
-## 🙋 About Me
+## ☺️ About Me
 
-- 👨‍💻 IT Security Ops Engineer @ Etiqa
-- 🎓 Computer Networks & Security (UTM)
-- 🌍 Based in Johor, Malaysia
-- 💬 Passionate about bridging theory and practice in cybersecurity
+- 👨‍💻 System Technical Support (got lot of task to complete)
+- 🎓 Basically i'm Engineering Graduate now turning into Computer Science Student( fuyyoh)
+- 🌍 Im a family guy, gotta divide my times for family, work, assignment...and my precious self .
+- 💬 I love art and programming,and also techinacal work like electronics.
 
 ---
 
