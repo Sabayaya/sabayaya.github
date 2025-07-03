@@ -27,10 +27,10 @@ So here is my coursework Enjoy!
 
 ## ☺️ About Me
 
-- 👨‍💻 System Technical Support (got lot of task to complete)
-- 🎓 Basically i'm Engineering Graduate now turning into Computer Science Student( fuyyoh)
-- 🌍 Im a family guy, gotta divide my times for family, work, assignment...and my precious self .
-- 💬 I love art and programming,and also techinacal work like electronics.
+- 😎 System Technical Support (got lot of task to complete)
+- 🐾 Basically i'm Engineering Graduate now turning into Computer Science Student( fuyyoh)
+- 🤠 Im a family guy, gotta divide my times for family, work, assignment...and my precious self .
+- 💕 I love art and programming,and also techinical work like electronics. I am a good cheff too.
 
 ---
 
